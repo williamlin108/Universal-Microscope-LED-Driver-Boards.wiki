@@ -14,6 +14,8 @@ Many of you may have seen my previous posts on the Microscopy Reddit community a
 
 As of 12/3/2025 I have been able to accomplish 1,2,3,5,6. The driver currently is in a buck mode operating between 9-12V with fSW of 1.1mHz, however, I plan to decrease fSW to 600kHz at the cost of increasing LED ripple from 2.5% to around 5%. The current switching losses do not permit a fanless design, and I believe that at 600kHz and 5% ripple, even high speed video cameras will not be able to capture visible "flicker". The 1 channel driver design is centered around the TPS92642 which you can see [here](https://www.digikey.com/en/products/detail/texas-instruments/TPS92642QPWPRQ1/22147231?s=N4IgTCBcDaICoAUDKBOMA2ALBAugXyA).
 
+The LED that is currently being used is the 4000K high CRI bin variant of the Nichia 519A V-1. The B35AM is an alternative option for a slightly different color profile more optimized for animal cells (or anything that favors red in general), albeit with a lower peak brightness of around 10-20% (do note that even at 20% brightness the 519A is already bright enough for 40x magnification at 0.65NA with a Olympus Abbe condenser)
+
 The rough hierarchy is as follows:
 4L Driver board, contains the 9V/12V power input and LED connector, does the voltage stepdown and current regulation
 2L off-the-shelf USB-C trigger board, provides the 9V power to the driver board and negotiates with the external USB-C power brick for proper voltage
