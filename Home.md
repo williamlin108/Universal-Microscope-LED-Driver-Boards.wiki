@@ -1,6 +1,6 @@
 Welcome to the Universal-Microscope-LED-Driver-Boards wiki!
 
-Hello There!
+Hello There! This is a general GitHub project for creating a new "EMS", similar to the RMS but for electronics. We try to create the complicated and costly to prototype PCB designs for various discontinued microscopes with vintage electronics. We currently focus on illumination, but in the far future I wish to expand to CNC stages and a sub $100 c c mount camera module with wider compatibility.
 
 Many of you may have seen my previous posts on the Microscopy Reddit community about working on a new 5amp LED driver for the BH2 BHTU series. To recap, these were some of the original "hardware objectives" of the project:
 
